@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #2563eb;
+  --primary-fg: #ffffff;
+  --muted: #f3f4f6;
+  --muted-fg: #6b7280;
+  --border: #e5e7eb;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+
+/* Safe area for notch / home bar */
+.safe-top    { padding-top: env(safe-area-inset-top); }
+.safe-bottom { padding-bottom: calc(4rem + env(safe-area-inset-bottom)); }
+
+body { -webkit-text-size-adjust: 100%; background: #f9fafb; color: #111827; }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
